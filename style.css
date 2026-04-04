@@ -618,8 +618,8 @@ section {
     transition: width 1s ease-in-out;
 }
 
-.bar-a { background: var(--secondary); }
-.bar-b { background: var(--primary); }
+.bar-a { background: var(--primary); }
+.bar-b { background: var(--secondary); }
 
 .note { font-size: 0.85rem; color: var(--secondary); margin-top: 20px; }
 
